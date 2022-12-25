@@ -10,7 +10,7 @@ Nords have the same noble setup as vanilla dwarves.
 
 In general, this is the most "vanilla-like" experience. Nords are larger than dwarves and thus more effective in combat, but they don't have access to good metals unless you can find ebony in the ground, and everyone _else_ also has ebony.
 
-* Orsimer
+# Orsimer
 
 Orsimer have a completely different noble setup from vanilla dwarve, with a completely different playstyle.
 
